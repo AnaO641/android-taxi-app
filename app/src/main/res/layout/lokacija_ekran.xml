@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFF5E1">
+
+    <!-- Polje za unos adrese -->
+    <EditText
+        android:id="@+id/locationInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Unesite adresu"
+        android:inputType="text"
+        android:padding="12dp"
+        android:background="@drawable/edittext_selector"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Dugme za pretragu -->
+    <Button
+        android:id="@+id/searchButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pretraga"
+        android:textColor="#000000"
+        android:backgroundTint="#FFD700"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/button_gold" />
+
+    <!-- GPS dugme -->
+    <Button
+        android:id="@+id/gpsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trenutna lokacija"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#800020"
+        android:textStyle="bold"
+        android:background="@drawable/button_burgundy"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Mapa -->
+    <org.osmdroid.views.MapView
+        android:id="@+id/map"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="4dp"
+        android:background="#ECECEC" />
+
+</LinearLayout>
